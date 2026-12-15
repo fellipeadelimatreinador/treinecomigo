@@ -9,7 +9,7 @@ Mantenha styles.css, script.js e a pasta assets junto ao index.html.
 As fontes do Google precisam de internet; sem internet o site usa fontes alternativas.
 
 PARA PUBLICAR NO GITHUB PAGES
-1. Abra https://github.com/fellipeadelimatreinador/fellipelima
+1. Abra https://github.com/fellipeadelimatreinador/treinecomigo
 2. Use Add file > Upload files.
 3. Envie o CONTEÚDO desta pasta para a raiz do repositório: index.html,
    styles.css, script.js e a pasta assets. Não envie apenas o ZIP.
@@ -17,7 +17,7 @@ PARA PUBLICAR NO GITHUB PAGES
 5. Em Settings > Pages, escolha Deploy from a branch.
 6. Selecione a branch main, a pasta / (root) e clique em Save.
 7. Aguarde o GitHub concluir a publicação. O endereço esperado é:
-   https://fellipeadelimatreinador.github.io/fellipelima/
+   https://fellipeadelimatreinador.github.io/treinecomigo/
 
 Se o repositório já possui o pacote anterior em React, esta versão HTML
 não depende desses arquivos antigos. O index.html precisa ficar na raiz.
